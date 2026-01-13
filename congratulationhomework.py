@@ -1,3 +1,2 @@
-name = input("Enter your name: ")
-message = "Congratulations " + name + "!"
-print(message)
+message = input("Enter the congratulation message: ")
+print(message.upper())
